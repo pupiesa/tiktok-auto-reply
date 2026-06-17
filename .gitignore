@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Sensitive data - DO NOT COMMIT
+auth_state
+cookies.json
+chrome_profile/
+replied_cache.json
+auto_reply.log
+debug/

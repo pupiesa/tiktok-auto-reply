@@ -1,0 +1,26 @@
+{
+  "poll_interval_seconds": 15,
+  "reply_delay_min_ms": 1000,
+  "reply_delay_max_ms": 3000,
+  "browser_headed": false,
+  "login_method": "menu",
+  "auto_replies": [
+    {
+      "trigger": "hello",
+      "reply": "Hi there! Thanks for reaching out. How can I help you?"
+    },
+    {
+      "trigger": "hi",
+      "reply": "Hey! Thanks for your message. What can I do for you?"
+    },
+    {
+      "trigger": "price",
+      "reply": "Thanks for your interest! Check out the link in my bio for pricing details."
+    },
+    {
+      "trigger": "link",
+      "reply": "Sure! Here's the link: [paste your link here]"
+    }
+  ],
+  "default_reply": "Thanks for your message! I'll get back to you soon."
+}
